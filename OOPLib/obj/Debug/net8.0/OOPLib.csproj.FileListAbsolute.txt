@@ -1,0 +1,11 @@
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\bin\Debug\net8.0\OOPLib.deps.json
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\bin\Debug\net8.0\OOPLib.dll
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\bin\Debug\net8.0\OOPLib.pdb
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\obj\Debug\net8.0\OOPLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\obj\Debug\net8.0\OOPLib.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\obj\Debug\net8.0\OOPLib.AssemblyInfo.cs
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\obj\Debug\net8.0\OOPLib.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\obj\Debug\net8.0\OOPLib.dll
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\obj\Debug\net8.0\refint\OOPLib.dll
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\obj\Debug\net8.0\OOPLib.pdb
+C:\Users\PC\Desktop\Терн\ООП\Lab8\OOPLib\obj\Debug\net8.0\ref\OOPLib.dll

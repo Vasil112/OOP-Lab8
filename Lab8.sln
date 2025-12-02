@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab8", "Lab8\Lab8.csproj", "{EE35483C-9B93-413F-84E4-1552EF37B33F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOPLib", "OOPLib\OOPLib.csproj", "{40A58C61-8D3B-43B0-9CE9-A6CB06328219}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE35483C-9B93-413F-84E4-1552EF37B33F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE35483C-9B93-413F-84E4-1552EF37B33F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE35483C-9B93-413F-84E4-1552EF37B33F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE35483C-9B93-413F-84E4-1552EF37B33F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40A58C61-8D3B-43B0-9CE9-A6CB06328219}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40A58C61-8D3B-43B0-9CE9-A6CB06328219}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40A58C61-8D3B-43B0-9CE9-A6CB06328219}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40A58C61-8D3B-43B0-9CE9-A6CB06328219}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20B3C9E0-9AA6-4BE1-9D4D-2D65084B061B}
+	EndGlobalSection
+EndGlobal
